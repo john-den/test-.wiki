@@ -8,11 +8,11 @@ Welcome to the test- wiki!
 
 <groupId>com.abc.pdr.etl</groupId>
 
-<artifactId>pdr-memberETL</artifactId>
+<artifactId>memberETL</artifactId>
 
 <version>1.0.0</version>
 
-<name>PDR Member ETL App</name>
+<name>Member ETL App</name>
 
 <description/>
 
